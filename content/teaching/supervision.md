@@ -2,7 +2,7 @@
 title: Thesis and Internship Supervision
 ---
 
-I supervise BSc and MSc theses and internships. Prospective students can arrange an initial in-person meeting to discuss their proposed work. The following guidelines describe my expectations for thesis work.
+I supervise BSc and MSc theses and internships. Prospective students can arrange an initial in-person meeting to discuss their proposed work. The following guidelines describe my expectations for thesis and internship work. Rules specific to theses are identified separately.
 
 ## Topics
 
@@ -35,10 +35,16 @@ Knowing my own limitations, I leave proofreading and checking the linguistic qua
 
 Spoken consultations are the primary form of communication. Email and written Discord messages are secondary. For thesis-related emails, include the term `szakdolgozat` or `diplomamunka` in the subject. I accept emails only from addresses ending in `@stud.u-szeged.hu` or `@inf.u-szeged.hu`, sent to [geryxyz@inf.u-szeged.hu](mailto:geryxyz@inf.u-szeged.hu).
 
-I expect continuous work throughout the semesters. Send completed sections as early as possible. Reviewing a section typically takes one week, although this depends on several factors. Major changes close to the deadline may not be reviewed before assessment.
-
 I aim to respond as quickly as possible, but supervision is part of my work, so I generally attend to it during working hours, weekdays from 08:00 to 16:00.
 
+## Progress and assessment
+
+Consistent, proactive work throughout the semester is a requirement for a passing grade in both thesis work and internships. This is an expectation of the institute or workplace, as applicable, and of me as your supervisor or manager. Do not wait for me to ask about your progress.
+
+- Provide a status report weekly, or at least every two weeks if weekly reporting is not possible. Describe what has been completed, what is planned next, and whether there are any blockers.
+- Give a live demonstration of the working system at least once a month, preferably more frequently.
+
+For thesis work, send completed sections as early as possible. Reviewing a section typically takes one week, although this depends on several factors. Major changes close to the deadline may not be reviewed before assessment.
 ## Applying for thesis supervision
 
 Students approaching graduation can contact me with topic proposals in January or September each year. I decide whether to accept the supervision after our discussion, possibly following further consideration. The initial meeting is always in person; see [[teaching/consultations|Student consultations]] to arrange it.
