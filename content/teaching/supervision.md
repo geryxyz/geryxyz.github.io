@@ -23,7 +23,7 @@ Students interested in scientific research are encouraged to explore my [[resear
 
 Where appropriate, a topic can be divided into subtopics so that several students can work on it. Everyone must agree to the collaboration. When defining subtopics, I aim to minimize dependencies between students while retaining the benefits of working together, such as examining problems from another student's perspective.
 
-I prefer spoken consultations every one to two weeks whenever possible. I aim to hold joint consultations across topics, since many general principles apply to all of them. There is also time to discuss individual problems and learn from one another's questions and mistakes.
+I prefer spoken consultations every one to two weeks whenever possible. Consultations may be individual or joint, depending on the circumstances. Joint consultations across topics can be useful because many general principles apply to all of them, and students can learn from one another's questions and mistakes. Individual problems can also be discussed during joint consultations.
 
 For meeting formats, appointments and the office location, see [[teaching/consultations|Student consultations]].
 
