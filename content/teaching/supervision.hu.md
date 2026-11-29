@@ -14,7 +14,6 @@ A szakterületemet és a korábbi munkatapasztalataimat figyelembe véve az alá
 
 - Python parancssori és hálózati alkalmazások.
 - Java asztali és parancssori alkalmazások.
-- C# asztali (WPF) és parancssori alkalmazások.
 
 A választott vagy javasolt téma kidolgozása mindig egy jól meghatározható, lehetőleg eddig nem kiaknázott problémát oldjon meg. Ha már létezik hasonló megvalósítás, a hallgatónak minden esetben ki kell értékelnie a saját és a korábbi megoldások közötti különbségeket.
 
