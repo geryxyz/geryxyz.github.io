@@ -23,7 +23,7 @@ A tudományos munka iránt érdeklődő hallgatók figyelmébe ajánlom a [[rese
 
 Bizonyos esetekben lehetőség van a témák további altémákra bontására. Ilyenkor több hallgató is dolgozhat ugyanazon a témán, azonban a közös munkába mindenkinek bele kell egyeznie. Az altémák meghatározásakor törekszem az egymástól való függés csökkentésére. A közös munka előnye ugyanakkor, hogy a felmerülő problémákat más hallgatók szemszögéből is megvizsgálhatjuk.
 
-Lehetőség szerint előnyben részesítem az egy-két hetente tartott élőszavas konzultációkat. Törekszem arra, hogy témától függetlenül közös konzultációs alkalmakat tartsunk, mivel sok általános elv mindegyik témát érinti. Az egyénileg felmerülő problémák megbeszélésére is van lehetőség, és tanulhatunk egymás kérdéseiből és hibáiból.
+Lehetőség szerint előnyben részesítem az egy-két hetente tartott élőszavas konzultációkat. A körülményektől függően a konzultációk lehetnek egyéniek vagy közösek. A különböző témákhoz kapcsolódó közös konzultációk hasznosak lehetnek, mivel sok általános elv mindegyik témát érinti, és a hallgatók tanulhatnak egymás kérdéseiből és hibáiból. A közös konzultációkon az egyénileg felmerülő problémák megbeszélésére is van lehetőség.
 
 A megbeszélések módjáról, az időpont-egyeztetésről és a helyszínről a [[teaching/consultations.hu|Fogadóórák és konzultációk]] oldalon található információ.
 
