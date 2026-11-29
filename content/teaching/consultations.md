@@ -20,7 +20,7 @@ Course-related consultations always take place in person.
 
 The same consultation rules apply to BSc and MSc theses and internships. The initial meeting must always take place in person and be arranged in advance. Subsequent consultations may take place in person or online via Discord. In either case, consultations are spoken discussions.
 
-For thesis topic selection, application requirements and expectations during supervision, see [[teaching/supervision|Thesis and internship supervision]].
+For thesis topic selection, application requirements and expectations during supervision, see [[teaching/supervision/index|Thesis and internship supervision]].
 
 ## Location
 

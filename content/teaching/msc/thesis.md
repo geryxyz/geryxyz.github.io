@@ -12,4 +12,4 @@ semesters:
 
 For arranging meetings during thesis supervision, see [[teaching/consultations#Thesis consultations|Thesis consultations]].
 
-See my [[teaching/supervision|supervision guidelines and application procedure]] for expectations, topic selection and applying.
+See my [[teaching/supervision/index|supervision guidelines and application procedure]] for expectations, topic selection and applying.

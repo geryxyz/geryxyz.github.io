@@ -12,4 +12,4 @@ For doctoral students and other research mentees, [[teaching/phd/how-i-write-rev
 
 Students can find information about arranging an appointment and finding a suitable time in [[teaching/consultations|Student consultations]].
 
-I supervise BSc and MSc theses and internships. My [[teaching/supervision|supervision guidelines and application procedure]] explain the expectations for thesis work and how to apply.
+I supervise BSc and MSc theses and internships. My [[teaching/supervision/index|supervision guidelines and application procedure]] explain the expectations for thesis work and how to apply.

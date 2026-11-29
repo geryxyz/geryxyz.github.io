@@ -20,7 +20,7 @@ A kurzusokhoz kapcsolódó konzultációk minden esetben személyesen történne
 
 A szakdolgozati és diplomamunka-konzultációkra, valamint a szakmai gyakorlatra azonos szabályok vonatkoznak. Az első megbeszélés minden esetben személyesen, előzetesen egyeztetett időpontban történik. A további konzultációk személyesen vagy online, Discordon keresztül is tarthatók. A megbeszélések mindkét esetben élőszóban történnek.
 
-A dolgozati témaválasztásról, a jelentkezésről és a témavezetés során támasztott elvárásokról a [[teaching/supervision.hu|Szakdolgozat, diplomamunka és szakmai gyakorlat témavezetése]] oldalon található információ.
+A dolgozati témaválasztásról, a jelentkezésről és a témavezetés során támasztott elvárásokról a [[teaching/supervision/index.hu|Szakdolgozat, diplomamunka és szakmai gyakorlat témavezetése]] oldalon található információ.
 
 ## Helyszín
 
