@@ -2,7 +2,7 @@
 title: Szakdolgozat, diplomamunka és szakmai gyakorlat témavezetése
 ---
 
-Vállalok szakmai gyakorlat, szakdolgozat és diplomamunka vezetését. Az érdeklődő hallgatók előzetesen egyeztetett, személyes megbeszélésen ismertethetik elképzeléseiket. Az alábbi útmutató a dolgozatok elkészítésével kapcsolatos elvárásaimat foglalja össze.
+Vállalok szakmai gyakorlat, szakdolgozat és diplomamunka vezetését. Az érdeklődő hallgatók előzetesen egyeztetett, személyes megbeszélésen ismertethetik elképzeléseiket. Az alábbi útmutató a dolgozatok elkészítésével és a szakmai gyakorlat teljesítésével kapcsolatos elvárásaimat foglalja össze. A kizárólag dolgozatokra vonatkozó szabályokat külön jelzem.
 
 ## Témák
 
@@ -35,10 +35,16 @@ A jelentkezéshez és a tárgyfelvételhez kapcsolódó adminisztrációs ügyek
 
 Az elsődleges kommunikációs forma az élőszavas konzultáció. Másodlagos a levelezés és a Discordon folytatott írásbeli kommunikáció. A dolgozattal kapcsolatos levelek tárgyában mindenképpen szerepeljen a `szakdolgozat` vagy a `diplomamunka` kifejezés. Leveleket csak `@stud.u-szeged.hu` vagy `@inf.u-szeged.hu` domainről és csak a [geryxyz@inf.u-szeged.hu](mailto:geryxyz@inf.u-szeged.hu) címre küldve fogadok el.
 
-A félévek során folyamatos munkavégzést várok el, ezért az elkészült részeket minél hamarabb el kell küldeni. Egy adott rész átnézésének ideje több tényezőtől függ, de átlagosan egy hét. A határidőhöz közeli, nagymértékű módosításokat esetleg nem tudom az értékelés előtt átnézni.
-
 Bár igyekszem minél hamarabb válaszolni, kérem, vegyük figyelembe, hogy a témavezetés a munkám része, ezért általában munkaidőben foglalkozom vele: hétköznap 8–16 óra között.
 
+## Előrehaladás és értékelés
+
+A félév során végzett folyamatos, proaktív munka az elégséges érdemjegy megszerzésének feltétele mind a szakdolgozat és a diplomamunka, mind a szakmai gyakorlat esetében. Ez az intézet, illetve a munkahely elvárása, és témavezetőként, illetve vezetőként én is ezt várom el. Ne várjatok arra, hogy én kérdezzek rá az előrehaladásotokra.
+
+- Hetente, de ha ez nem megoldható, legalább kéthetente adjatok előrehaladási beszámolót: mi készült el, mik a következő tervek, és van-e a munkát akadályozó tényező.
+- Legalább havonta egyszer, de lehetőleg gyakrabban tartsatok élő bemutatót a működő rendszerről.
+
+A dolgozat elkészült részeit minél hamarabb el kell küldeni. Egy adott rész átnézésének ideje több tényezőtől függ, de átlagosan egy hét. A határidőhöz közeli, nagymértékű módosításokat esetleg nem tudom az értékelés előtt átnézni.
 ## Jelentkezés témavezetésre
 
 A végzéshez közeli hallgatók minden év januárjában és szeptemberében kereshetnek meg témajavaslataikkal. A témavezetésről a közös megbeszélés után, akár további átgondolást követően születik döntés. Az első megbeszélés minden esetben személyesen történik; az időpont egyeztetéséhez lásd a [[teaching/consultations.hu|Fogadóórák és konzultációk]] oldalt.
