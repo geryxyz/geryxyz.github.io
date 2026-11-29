@@ -14,7 +14,6 @@ Given my areas of expertise and professional experience, I can supervise work in
 
 - Python command-line and network applications.
 - Java desktop and command-line applications.
-- C# desktop (WPF) and command-line applications.
 
 The chosen topic must address a clearly defined, preferably unexplored problem. If similar implementations already exist, the student must evaluate the differences between their own solution and earlier ones.
 
